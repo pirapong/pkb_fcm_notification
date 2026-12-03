@@ -1,3 +1,7 @@
+## 1.1.1
+
+* Widen dependency ranges: `firebase_core` 3–5 and `firebase_messaging` 15–17 (verified with `firebase_core` 5.2 / `firebase_messaging` 16.7 in an app on iOS and Android builds).
+
 ## 1.1.0
 
 * App icon badge: `PkbFcm.setBadge(count)` / `PkbFcm.clearBadge()` — iOS sets the number directly; Android returns `false`
